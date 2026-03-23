@@ -1,0 +1,30 @@
+section {
+    border-top: 1px black solid;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    /* centraliza tudo na horizontal */
+    align-items: center;
+    /* alinha verticalmente */
+    gap: 20px;
+    /* espaço entre imagem e texto */
+    text-align: left;
+    /* evita texto "quebrado" estranho */
+    margin-bottom: 5px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
